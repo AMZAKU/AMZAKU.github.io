@@ -1,0 +1,1 @@
+# AMZAKU.github.io
